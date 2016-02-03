@@ -6,7 +6,7 @@ Displays GPS position and status, sensor data and networks (cellular and WiFi) i
 <br/>
 <img alt="GPS without fix in SatStat" src="https://mvglasow.github.io/satstat/screenshots/satstat-search.png" width="240px" />&nbsp;<img alt="GPS fix in SatStat" src="https://mvglasow.github.io/satstat/screenshots/satstat-fix.png" width="240px" />
 
-### Meaning of colors
+### Meaning of colors in the map view
 > In a nutshell, each color stands for a location provider.
 
 > Red is GPS, though nowadays most devices also support GLONASS and/or Beidou. Those hybrid chips report all of these systems as extra GPS satellites, thus you get multiple systems under one provider.
