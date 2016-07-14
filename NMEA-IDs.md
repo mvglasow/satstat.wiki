@@ -5,9 +5,8 @@ chip. This is also the case in the Android GPS API, which is a high-level wrappe
 or alternative protocols.
 
 NMEA 0183 protocol uses two-character “talker IDs” at the beginning of each sentence, which identify
-the source of the sentence. A number of systems other than GNSS are supported. GP is the code for
-GPS, GN for GLONASS and BD for Beidou. (A talker ID for Galileo has ot yet been assigned at the time
-of this writing.)
+the source of the sentence. A number of systems other than GNSS are supported. GP is the ID for
+GPS, GL for GLONASS, GA for Galileo, BD for BeiDou and GN for generic GNSS using any combination of the mentioned sources ([reference](https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_(UBX-13003221)_Public.pdf#page=112)).
 
 Additionally, each satellite is identified by an NMEA ID, with different ranges assigned to each
 system. Thus, even when accessing such data through an API that discards NMEA talker IDs, the system
